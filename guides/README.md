@@ -1,0 +1,31 @@
+# Guides utilisateur
+
+[Catalogue](../README.md) · [Choisir une version](../versions/README.md) · [Installation](../README.md#installation)
+
+Les guides actuels concernent Minecraft Java 1.20.1 avec Fabric. Pour une distribution publiée, suivez le lien de documentation associé à sa version.
+
+## Joueurs
+
+| Objectif | Guide |
+| --- | --- |
+| Surveiller la soif, l’endurance et le froid | [Brioche](brioche.md) |
+| Comprendre les saisons et la météo | [Sorbet](sorbet.md) |
+| Régler les effets visuels et sonores | [Cannelle](cannelle.md) |
+| Ouvrir une boutique de troc | [Biscuit](biscuit.md) |
+| Changer une texture, un son ou une traduction | [Packs de ressources](../ressources/README.md) |
+
+## Administration du serveur
+
+| Objectif | Guide |
+| --- | --- |
+| Délimiter une région | [Gaufre](gaufre.md) |
+| Créer une catégorie de butin | [Miettes](miettes.md) |
+| Consulter les sanctions | [Bavoir](bavoir.md) |
+| Comprendre les dépendances intégrées | [Sucre](sucre.md) |
+| Modifier les sources de chaleur du monde | [Pack de données Brioche](../ressources/donnees.md) |
+
+## Diagnostiquer un problème
+
+1. Relevez les versions de Minecraft, du chargeur, de Fabric API et du mod sur les instances concernées.
+2. Si la connexion échoue, vérifiez le côté d’installation et les éventuels doublons dans `mods/`. Si une commande manque, contrôlez les permissions du compte et la version du guide.
+3. Reproduisez sur une copie de test et consultez `logs/latest.log`. Avant de partager un extrait, retirez les adresses, les identifiants privés et les chemins personnels.

@@ -1,0 +1,5 @@
+{
+  "sprites": ["cannelle:textures/cannelle/decorative/halo.png"],
+  "size": { "min": 0.24, "max": 0.24 },
+  "colors": ["#FFD080"]
+}

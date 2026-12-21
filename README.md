@@ -1,6 +1,13 @@
 # La Pâtisserie
 
-Mods indépendants pour Minecraft Java 1.20.1 sous Fabric. Choisissez les fonctionnalités dont vous avez besoin et consultez le guide de chaque mod.
+Mods indépendants pour Minecraft Java. Les guides actuels ciblent **Fabric 1.20.1**.
+
+| Documentation | Contenu |
+| --- | --- |
+| [Versions et compatibilité](versions/README.md) | Choisir le mod, sa version, la version de Minecraft et le chargeur |
+| [Guides utilisateur](guides/README.md) | Jouer, configurer un serveur et résoudre les problèmes courants |
+| [Tutoriels API](api/README.md) | Intégrer Sucre et Miettes dans un mod Java |
+| [Personnalisation des ressources](ressources/README.md) | Modifier textures, couleurs, sons, traductions et données avec des packs d’exemple |
 
 **Aucun JAR n’est publié pour le moment.** Les guides décrivent les fonctionnalités disponibles en développement.
 
@@ -23,6 +30,8 @@ Mods indépendants pour Minecraft Java 1.20.1 sous Fabric. Choisissez les foncti
 
 ## Installation
 
+Pour Minecraft Java **1.20.1 avec Fabric**, suivez ces étapes. Pour toute autre cible, consultez les prérequis de sa publication.
+
 1. Vérifiez dans le tableau si le mod doit être installé sur le serveur, sur le client ou sur les deux.
 2. Préparez chaque instance concernée avec Java 17, [Fabric Loader](https://fabricmc.net/use/) 0.19.3 ou plus récent et [Fabric API pour Minecraft 1.20.1](https://modrinth.com/mod/fabric-api/versions?g=1.20.1).
 3. Une fois la version publiée, sauvegardez le monde et arrêtez l’instance. Placez le JAR du mod et celui de Fabric API dans le dossier `mods/` sans les décompresser. Retirez les anciennes versions du même mod.
@@ -32,6 +41,4 @@ Les mods qui utilisent Sucre l’intègrent directement. Vous n’avez rien à i
 
 ## Versions
 
-Les JAR seront regroupés dans les [Releases GitHub](https://github.com/LaPatisserieFR/mods/releases). Chaque publication indiquera le mod, sa version, la version de Minecraft, le chargeur requis et les changements apportés.
-
-Pour retrouver les versions d’un mod, recherchez son nom dans les Releases. Lorsque des fichiers seront disponibles, choisissez le JAR dans la section **Assets** de la version souhaitée.
+Le [tableau de compatibilité](versions/README.md) répertoriera chaque distribution séparément avec ses guides et sa [Release GitHub](https://github.com/LaPatisserieFR/mods/releases). Deux versions du même mod pourront coexister pour une même version de Minecraft, et une version du mod pourra cibler plusieurs versions du jeu.
