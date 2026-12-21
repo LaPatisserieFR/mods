@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Pâtisserie — Mods Minecraft Fabric</title>
+<meta name="description" content="Choisissez vos mods Minecraft Java pour Fabric 1.20.1. Guides en français, commandes et versions de La Pâtisserie.">
+<link rel="icon" href="gateau.svg">
+<link rel="stylesheet" href="style.css">
+<header><nav><a class="brand" href="./"><img src="gateau.svg" width="44" height="44" alt="">La Pâtisserie</a>
+<a href="#mods">Les mods</a><a href="#installation">Installation</a></nav></header>
+<main>
+<section class="hero">
+<div><small>Minecraft Java · Fabric 1.20.1</small>
+<h1>Des mods<br>à la carte<span>.</span></h1>
+<p>Composez votre serveur Minecraft. Choisissez un mod et suivez son guide en français.</p>
+<a class="cta" href="#mods">Explorer les mods ↓</a></div>
+<img src="boutique.svg" alt="" width="480" height="320">
+</section>
+<section id="mods">
+<div class="row"><h2>Le catalogue</h2><input type="search" aria-label="Rechercher un mod" placeholder="Rechercher un mod…"></div>
+<div class="row"><div id="filters"></div><output aria-live="polite"></output></div>
+<div id="cards"></div>
+<noscript>Activez JavaScript pour consulter les fiches et les versions.</noscript>
+</section>
+<section id="installation">
+<small>Premiers pas</small><h2>Installer un mod</h2>
+<p>Les JAR ne sont pas encore publiés. Voici comment préparer votre installation.</p>
+<ol>
+<li>Préparez Minecraft Java 1.20.1 avec Java 17 et <a href="https://fabricmc.net/use/">Fabric Loader</a> 0.19.3 ou plus récent. Placez <a href="https://modrinth.com/mod/fabric-api/versions?g=1.20.1">Fabric API pour 1.20.1</a> dans le dossier <code>mods/</code> de l’instance Fabric.</li>
+<li>Consultez la fiche du mod pour savoir où l’installer. « Serveur » laisse les joueurs se connecter sans ajouter ce mod. « Client » concerne le jeu du joueur. Pour « Client et serveur », utilisez la même version des deux côtés.</li>
+<li>Quand le JAR sera disponible, sauvegardez le monde, arrêtez l’instance et placez le fichier dans <code>mods/</code> sans le décompresser. Retirez toute version précédente du même mod. Sucre est intégré quand il est nécessaire.</li>
+<li>Redémarrez avec Fabric et suivez le tutoriel du mod. En cas d’erreur, vérifiez les versions indiquées dans <code>logs/latest.log</code>.</li>
+</ol></section>
+</main>
+<footer>La Pâtisserie · Projet indépendant de Mojang et Microsoft <a href="#">Retour en haut ↑</a></footer>
+<dialog aria-labelledby="titre"><form method="dialog"><button aria-label="Fermer">×</button></form><article></article></dialog>
+<script src="versions.js"></script><script src="catalogue.js"></script>
+</html>
