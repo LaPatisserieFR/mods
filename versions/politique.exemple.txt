@@ -1,0 +1,15 @@
+# Garder uniquement les mods installés. Deux espaces entre valeur et chemin.
+officiel  mods/bavoir-fabric-1.20.1-1.1.0-alpha.1.jar
+officiel  mods/gaufre-fabric-1.20.1-0.2.2-alpha.1.jar
+officiel  mods/miettes-fabric-1.20.1-4.0.0-alpha.1.jar
+officiel  mods/sorbet-fabric-1.20.1-0.2.0-alpha.1.jar
+officiel  mods/brioche-fabric-1.20.1-0.2.0-alpha.1.jar
+officiel  mods/cannelle-fabric-1.20.1-0.3.0-alpha.1.jar
+
+# Remplacer chaque indication par un SHA-256 vérifié, puis retirer le signe # et l’espace.
+# <sha256>  fabric-server-launch.jar
+# <sha256>  server.jar
+# <sha256>  fabric-server-launcher.properties
+# <sha256>  mods/fabric-api-version.jar
+# <sha256>  mods/mon-addon.jar
+# Ajouter les autres JAR du serveur et des dossiers surveillés.

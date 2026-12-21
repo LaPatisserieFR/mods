@@ -11,7 +11,6 @@ Les guides actuels concernent Minecraft Java 1.20.1 avec Fabric. Pour une distri
 | Surveiller la soif, l’endurance et le froid | [Brioche](brioche.md) |
 | Comprendre les saisons et la météo | [Sorbet](sorbet.md) |
 | Régler les effets visuels et sonores | [Cannelle](cannelle.md) |
-| Ouvrir une boutique de troc | [Biscuit](biscuit.md) |
 | Changer une texture, un son ou une traduction | [Packs de ressources](../ressources/README.md) |
 
 ## Administration du serveur

@@ -1,0 +1,8 @@
+*.jar
+*.p12
+*.pfx
+*.jks
+*.dpapi
+*.map
+*.key
+*.pem

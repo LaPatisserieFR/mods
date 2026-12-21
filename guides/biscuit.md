@@ -2,6 +2,8 @@
 
 # Biscuit
 
+> Documentation de développement. Biscuit est exclu de la première vague alpha.
+
 Ouvrez une boutique et échangez des objets entre joueurs.
 
 **Minecraft Java 1.20.1 · Fabric · Serveur**

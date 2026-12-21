@@ -4,7 +4,7 @@
 
 Créez des tables de butin et des blocs à fouiller.
 
-**Minecraft Java 1.20.1 · Fabric · Serveur**
+**Minecraft Java 1.20.1 · Fabric · Serveur** · 4.0.0-alpha.1 · [Télécharger le JAR](https://github.com/LaPatisserieFR/mods/releases/download/miettes-v4.0.0-alpha.1-mc1.20.1-fabric/miettes-fabric-1.20.1-4.0.0-alpha.1.jar) · [Notes de version](https://github.com/LaPatisserieFR/mods/releases/tag/miettes-v4.0.0-alpha.1-mc1.20.1-fabric)
 
 Installez le mod sur le serveur uniquement. Les joueurs peuvent se connecter avec un client vanilla. [Prérequis et installation](../README.md#installation).
 

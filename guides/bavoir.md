@@ -4,7 +4,7 @@
 
 Modérez le serveur et consultez l’historique des sanctions.
 
-**Minecraft Java 1.20.1 · Fabric · Serveur**
+**Minecraft Java 1.20.1 · Fabric · Serveur** · 1.1.0-alpha.1 · [Télécharger le JAR](https://github.com/LaPatisserieFR/mods/releases/download/bavoir-v1.1.0-alpha.1-mc1.20.1-fabric/bavoir-fabric-1.20.1-1.1.0-alpha.1.jar) · [Notes de version](https://github.com/LaPatisserieFR/mods/releases/tag/bavoir-v1.1.0-alpha.1-mc1.20.1-fabric)
 
 Installez le mod sur le serveur uniquement. Les joueurs peuvent se connecter avec un client vanilla. [Prérequis et installation](../README.md#installation).
 

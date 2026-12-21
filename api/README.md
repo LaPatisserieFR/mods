@@ -2,7 +2,9 @@
 
 [Catalogue](../README.md) · [Compatibilité](../versions/README.md)
 
-Ces exemples ciblent Java 17 et Fabric pour Minecraft 1.20.1. Ils supposent que vous disposez déjà des dépendances de développement. Aucun JAR public n’est fourni pour le moment.
+[Créer et distribuer un add-on indépendant](addons.md)
+
+Ces exemples ciblent Java 17 et Fabric pour Minecraft 1.20.1. Ils supposent que vous disposez déjà des dépendances de développement. Le JAR de Miettes est accessible depuis le [catalogue](../versions/README.md). L’artefact de développement Sucre API reste privé.
 
 | Interface | Tutoriel | Résultat |
 | --- | --- | --- |
@@ -16,7 +18,7 @@ Dans un projet Fabric Loom, placez les dépendances locales autorisées dans `li
 ```groovy
 dependencies {
     compileOnly files("libs/sucre-api-0.9.0.jar")
-    modImplementation files("libs/miettes-fabric-1.20.1-4.0.0.jar")
+    modImplementation files("libs/miettes-fabric-1.20.1-4.0.0-alpha.1.jar")
 }
 ```
 
