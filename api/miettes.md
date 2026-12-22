@@ -1,4 +1,4 @@
-# Miettes 4.0.0 · Consulter une catégorie
+# Miettes 4.1.0 · Consulter une catégorie
 
 [Préparer le projet](README.md) · [Créer le butin de test](../guides/miettes.md)
 
