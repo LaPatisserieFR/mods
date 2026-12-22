@@ -1,4 +1,4 @@
-# Sucre 0.9.0 · Lire un solde
+# Sucre 0.9.1 · Lire un solde
 
 [Préparer le projet](README.md) · [Guide utilisateur](../guides/sucre.md)
 
