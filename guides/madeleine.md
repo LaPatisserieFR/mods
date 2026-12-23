@@ -4,7 +4,7 @@
 
 Parlez à portée de voix et donnez une identité à votre personnage.
 
-**Minecraft Java 1.20.1 · Fabric · Serveur** · 0.1.0-alpha.1 · [Télécharger le JAR](https://github.com/LaPatisserieFR/mods/releases/download/madeleine-v0.1.0-alpha.1-mc1.20.1-fabric/madeleine-fabric-1.20.1-0.1.0-alpha.1.jar) · [Notes de version](https://github.com/LaPatisserieFR/mods/releases/tag/madeleine-v0.1.0-alpha.1-mc1.20.1-fabric)
+**Minecraft Java 1.20.1 · Fabric · Serveur** · 0.1.0-alpha.2 · [Télécharger le JAR](https://github.com/LaPatisserieFR/mods/releases/download/madeleine-v0.1.0-alpha.2-mc1.20.1-fabric/madeleine-fabric-1.20.1-0.1.0-alpha.2.jar) · [Notes de version](https://github.com/LaPatisserieFR/mods/releases/tag/madeleine-v0.1.0-alpha.2-mc1.20.1-fabric)
 
 Installez le mod sur le serveur uniquement. Les joueurs peuvent se connecter avec un client vanilla. [Prérequis et installation](../README.md#installation).
 

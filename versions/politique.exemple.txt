@@ -4,11 +4,11 @@ officiel  mods/biscuit-fabric-1.20.1-0.1.0-alpha.1.jar
 officiel  mods/gaufre-fabric-1.20.1-0.2.2-alpha.3.jar
 officiel  mods/miettes-fabric-1.20.1-4.1.1-alpha.1.jar
 officiel  mods/sorbet-fabric-1.20.1-0.2.0-alpha.4.jar
-officiel  mods/brioche-fabric-1.20.1-0.3.0-alpha.1.jar
+officiel  mods/brioche-fabric-1.20.1-0.3.1-alpha.2.jar
 officiel  mods/cannelle-fabric-1.20.1-0.3.0-alpha.2.jar
 officiel  mods/sucette-fabric-1.20.1-0.1.0-alpha.1.jar
-officiel  mods/madeleine-fabric-1.20.1-0.1.0-alpha.1.jar
-officiel  mods/tisane-fabric-1.20.1-0.1.0-alpha.1.jar
+officiel  mods/madeleine-fabric-1.20.1-0.1.0-alpha.2.jar
+officiel  mods/tisane-fabric-1.20.1-0.1.0-alpha.2.jar
 
 # Remplacer chaque indication par un SHA-256 vérifié, puis retirer le signe # et l’espace.
 # <sha256>  fabric-server-launch.jar

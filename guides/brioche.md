@@ -4,7 +4,7 @@
 
 Ajoutez la soif, l’endurance et la température à la survie.
 
-**Minecraft Java 1.20.1 · Fabric · Client et serveur** · 0.3.0-alpha.1 · [Télécharger le JAR](https://github.com/LaPatisserieFR/mods/releases/download/brioche-v0.3.0-alpha.1-mc1.20.1-fabric/brioche-fabric-1.20.1-0.3.0-alpha.1.jar) · [Notes de version](https://github.com/LaPatisserieFR/mods/releases/tag/brioche-v0.3.0-alpha.1-mc1.20.1-fabric)
+**Minecraft Java 1.20.1 · Fabric · Client et serveur** · 0.3.1-alpha.2 · [Télécharger le JAR](https://github.com/LaPatisserieFR/mods/releases/download/brioche-v0.3.1-alpha.2-mc1.20.1-fabric/brioche-fabric-1.20.1-0.3.1-alpha.2.jar) · [Notes de version](https://github.com/LaPatisserieFR/mods/releases/tag/brioche-v0.3.1-alpha.2-mc1.20.1-fabric)
 
 Installez la même version sur le serveur et chez chaque joueur. [Prérequis et installation](../README.md#installation).
 
