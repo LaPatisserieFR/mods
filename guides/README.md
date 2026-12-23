@@ -11,6 +11,7 @@ Les guides actuels concernent Minecraft Java 1.20.1 avec Fabric. Pour une distri
 | Surveiller la soif, l’endurance et le froid | [Brioche](brioche.md) |
 | Comprendre les saisons et la météo | [Sorbet](sorbet.md) |
 | Régler les effets visuels et sonores | [Cannelle](cannelle.md) |
+| Chuchoter, parler ou crier en vocal | [Sucette](sucette.md) |
 | Changer une texture, un son ou une traduction | [Packs de ressources](../ressources/README.md) |
 
 ## Administration du serveur
@@ -20,6 +21,7 @@ Les guides actuels concernent Minecraft Java 1.20.1 avec Fabric. Pour une distri
 | Délimiter une région | [Gaufre](gaufre.md) |
 | Créer une catégorie de butin | [Miettes](miettes.md) |
 | Consulter les sanctions | [Bavoir](bavoir.md) |
+| Régler les portées du vocal | [Sucette](sucette.md#régler-le-serveur) |
 | Comprendre les dépendances intégrées | [Sucre](sucre.md) |
 | Modifier les sources de chaleur du monde | [Pack de données Brioche](../ressources/donnees.md) |
 

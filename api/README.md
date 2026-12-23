@@ -9,7 +9,7 @@ Ces exemples ciblent Java 17 et Fabric pour Minecraft 1.20.1. Ils supposent que 
 | Interface | Tutoriel | Résultat |
 | --- | --- | --- |
 | Sucre 0.9.1 | [Lire un solde](sucre.md) | Afficher un montant si une monnaie par défaut existe |
-| Miettes 4.1.0 | [Consulter une catégorie](miettes.md) | Distinguer une catégorie disponible d’une erreur |
+| Miettes 4.1.1 | [Consulter une catégorie](miettes.md) | Distinguer une catégorie disponible d’une erreur |
 
 ## Préparer le projet
 
@@ -18,7 +18,7 @@ Dans un projet Fabric Loom, placez les dépendances locales autorisées dans `li
 ```groovy
 dependencies {
     compileOnly files("libs/sucre-api-0.9.1.jar")
-    modImplementation files("libs/miettes-fabric-1.20.1-4.1.0-alpha.1.jar")
+    modImplementation files("libs/miettes-fabric-1.20.1-4.1.1-alpha.1.jar")
 }
 ```
 
