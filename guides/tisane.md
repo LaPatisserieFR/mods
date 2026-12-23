@@ -4,7 +4,7 @@
 
 Soignez fractures, plaies et brûlures, seul ou à plusieurs.
 
-**Minecraft Java 1.20.1 · Fabric · Client et serveur** · En développement, pas encore de JAR public
+**Minecraft Java 1.20.1 · Fabric · Client et serveur** · 0.1.0-alpha.1 · [Télécharger le JAR](https://github.com/LaPatisserieFR/mods/releases/download/tisane-v0.1.0-alpha.1-mc1.20.1-fabric/tisane-fabric-1.20.1-0.1.0-alpha.1.jar) · [Notes de version](https://github.com/LaPatisserieFR/mods/releases/tag/tisane-v0.1.0-alpha.1-mc1.20.1-fabric)
 
 Installez la même version sur le serveur et chez chaque joueur : un client sans Tisane, ou dans une version incompatible, est refusé. [Prérequis et installation](../README.md#installation).
 

@@ -13,6 +13,7 @@ Les guides actuels concernent Minecraft Java 1.20.1 avec Fabric. Pour une distri
 | Régler les effets visuels et sonores | [Cannelle](cannelle.md) |
 | Créer son personnage et parler en RP | [Madeleine](madeleine.md) |
 | Chuchoter, parler ou crier en vocal | [Sucette](sucette.md) |
+| Soigner ses blessures et celles des autres | [Tisane](tisane.md) |
 | Changer une texture, un son ou une traduction | [Packs de ressources](../ressources/README.md) |
 
 ## Administration du serveur
@@ -25,6 +26,7 @@ Les guides actuels concernent Minecraft Java 1.20.1 avec Fabric. Pour une distri
 | Consulter les sanctions | [Bavoir](bavoir.md) |
 | Régler le chat RP et l’identité | [Madeleine](madeleine.md#régler-le-serveur) |
 | Régler les portées du vocal | [Sucette](sucette.md#régler-le-serveur) |
+| Choisir la difficulté des blessures et du coma | [Tisane](tisane.md#choisir-la-difficulté) |
 | Comprendre les dépendances intégrées | [Sucre](sucre.md) |
 | Modifier les sources de chaleur du monde | [Pack de données Brioche](../ressources/donnees.md) |
 

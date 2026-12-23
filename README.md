@@ -19,12 +19,13 @@ Les versions alpha sont disponibles pour les essais. Le démarrage en jeu reste 
 | [Miettes](guides/miettes.md) | Tables de butin et points de fouille | Serveur | 4.1.1-alpha.1 | [JAR ↓](https://github.com/LaPatisserieFR/mods/releases/download/miettes-v4.1.1-alpha.1-mc1.20.1-fabric/miettes-fabric-1.20.1-4.1.1-alpha.1.jar) |
 | [Sorbet](guides/sorbet.md) | Climats, météo et saisons | Serveur | 0.2.0-alpha.4 | [JAR ↓](https://github.com/LaPatisserieFR/mods/releases/download/sorbet-v0.2.0-alpha.4-mc1.20.1-fabric/sorbet-fabric-1.20.1-0.2.0-alpha.4.jar) |
 | [Sucette](guides/sucette.md) | Vocal de proximité, avec Simple Voice Chat | Serveur · client facultatif | 0.1.0-alpha.1 | [JAR ↓](https://github.com/LaPatisserieFR/mods/releases/download/sucette-v0.1.0-alpha.1-mc1.20.1-fabric/sucette-fabric-1.20.1-0.1.0-alpha.1.jar) |
+| [Tisane](guides/tisane.md) | Blessures, soins, coma et maladies | Client et serveur | 0.1.0-alpha.1 | [JAR ↓](https://github.com/LaPatisserieFR/mods/releases/download/tisane-v0.1.0-alpha.1-mc1.20.1-fabric/tisane-fabric-1.20.1-0.1.0-alpha.1.jar) |
 
-[Sucre](guides/sucre.md) est intégré aux neuf mods. Les développeurs peuvent consulter les [tutoriels API](api/README.md) et le [guide des add-ons](api/addons.md).
+[Sucre](guides/sucre.md) est intégré aux dix mods. Les développeurs peuvent consulter les [tutoriels API](api/README.md) et le [guide des add-ons](api/addons.md).
 
 ## En développement
 
-Caramel (économie), Glaçage (interfaces graphiques), Mille-feuille (factions) et [Tisane](guides/tisane.md) (soins) ne font pas partie de cette vague alpha.
+Caramel (économie), Glaçage (interfaces graphiques) et Mille-feuille (factions) ne font pas partie de cette vague alpha.
 
 ## Installation
 
