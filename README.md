@@ -21,7 +21,7 @@ Les versions alpha sont disponibles pour les essais. Le démarrage en jeu reste 
 
 ## En développement
 
-Biscuit (boutiques), Caramel (économie), Mille-feuille (factions), Sucette (vocal de proximité) et Tisane (soins) ne font pas partie de cette vague alpha.
+Biscuit (boutiques), Caramel (économie), Glaçage (interfaces graphiques), Madeleine (chat RP et identité), Mille-feuille (factions), Sucette (vocal de proximité) et Tisane (soins) ne font pas partie de cette vague alpha.
 
 ## Installation
 
