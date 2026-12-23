@@ -68,7 +68,7 @@ try {
             }
             $digest = $official[$Matches[1]]
             $selected++
-        } elseif ($name -match '^mods/(bavoir|brioche|cannelle|gaufre|miettes|sorbet)-fabric-') {
+        } elseif ($name -match '^mods/(bavoir|biscuit|brioche|cannelle|gaufre|madeleine|miettes|sorbet|sucette|tisane)-fabric-') {
             throw "Utiliser officiel pour $name"
         }
         $expected.Add($name,$digest)
