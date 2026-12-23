@@ -4,7 +4,7 @@
 
 Faites évoluer les cultures et la météo au fil des saisons.
 
-**Minecraft Java 1.20.1 · Fabric · Serveur** · 0.2.0-alpha.3 · [Télécharger le JAR](https://github.com/LaPatisserieFR/mods/releases/download/sorbet-v0.2.0-alpha.3-mc1.20.1-fabric/sorbet-fabric-1.20.1-0.2.0-alpha.3.jar) · [Notes de version](https://github.com/LaPatisserieFR/mods/releases/tag/sorbet-v0.2.0-alpha.3-mc1.20.1-fabric)
+**Minecraft Java 1.20.1 · Fabric · Serveur** · 0.2.0-alpha.4 · [Télécharger le JAR](https://github.com/LaPatisserieFR/mods/releases/download/sorbet-v0.2.0-alpha.4-mc1.20.1-fabric/sorbet-fabric-1.20.1-0.2.0-alpha.4.jar) · [Notes de version](https://github.com/LaPatisserieFR/mods/releases/tag/sorbet-v0.2.0-alpha.4-mc1.20.1-fabric)
 
 Installez le mod sur le serveur uniquement. Les joueurs peuvent se connecter avec un client vanilla. [Prérequis et installation](../README.md#installation).
 
