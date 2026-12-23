@@ -16,6 +16,18 @@ Ces versions illustrent la convention. Elles ne constituent aucune annonce de co
 
 Le fichier de la première ligne se nomme `exemple-fabric-1.20.1-1.3.0.jar`.
 
+## Contrôles avant publication
+
+Règle du 23 décembre 2026, pour tous les mods. Elle prime sur les protocoles de mesure écrits dans les specs.
+
+| Moment | Contrôles |
+| --- | --- |
+| Chaque alpha | Build et tests verts, démarrage du JAR signé, essai en jeu de ce qui a changé. |
+| Alpha qui modifie du code exécuté à chaque tick ou à chaque image | En plus, un seul profil court : 100 joueurs simulés côté serveur, une scène représentative côté client. Lire la part du mod dans le profil et la comparer au seuil de la spec. Au-dessus du seuil, corriger avant de publier. |
+| Version stable | Protocole complet des specs : au moins 6 000 ticks par série, FPS et toutes les configurations. |
+
+Une mesure complète encore ouverte ne bloque pas une alpha. Sa tâche reste décochée jusqu’à la version stable.
+
 ## Procédure
 
 Pour une alpha, utiliser le numéro complet (par exemple `1.3.0-alpha.1`) dans le manifeste, le fichier et le tag. Cocher **Pre-release**. Vérifier [la licence](../LICENCE-MODS.md), les crédits tiers, [la signature](signature.md) et l’empreinte du JAR final. Joindre son empreinte et le certificat public. Les clés privées, fichiers de correspondance ProGuard et archives de travail restent hors du dépôt.
