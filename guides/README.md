@@ -18,6 +18,7 @@ Les guides actuels concernent Minecraft Java 1.20.1 avec Fabric. Pour une distri
 
 | Objectif | Guide |
 | --- | --- |
+| Ouvrir des boutiques | [Biscuit](biscuit.md) |
 | Délimiter une région | [Gaufre](gaufre.md) |
 | Créer une catégorie de butin | [Miettes](miettes.md) |
 | Consulter les sanctions | [Bavoir](bavoir.md) |

@@ -11,6 +11,7 @@ Les versions alpha sont disponibles pour les essais. Le démarrage en jeu reste 
 | Mod | Fonction | Installation | Version | Téléchargement |
 | --- | --- | --- | --- | --- |
 | [Bavoir](guides/bavoir.md) | Modération, sanctions et historique des actions | Serveur | 1.1.1-alpha.1 | [JAR ↓](https://github.com/LaPatisserieFR/mods/releases/download/bavoir-v1.1.1-alpha.1-mc1.20.1-fabric/bavoir-fabric-1.20.1-1.1.1-alpha.1.jar) |
+| [Biscuit](guides/biscuit.md) | Boutiques admin et boutiques de joueurs | Serveur | 0.1.0-alpha.1 | [JAR ↓](https://github.com/LaPatisserieFR/mods/releases/download/biscuit-v0.1.0-alpha.1-mc1.20.1-fabric/biscuit-fabric-1.20.1-0.1.0-alpha.1.jar) |
 | [Brioche](guides/brioche.md) | Soif, endurance et température corporelle | Client et serveur | 0.3.0-alpha.1 | [JAR ↓](https://github.com/LaPatisserieFR/mods/releases/download/brioche-v0.3.0-alpha.1-mc1.20.1-fabric/brioche-fabric-1.20.1-0.3.0-alpha.1.jar) |
 | [Cannelle](guides/cannelle.md) | Ambiances sonores et effets visuels | Client · serveur facultatif | 0.3.0-alpha.2 | [JAR ↓](https://github.com/LaPatisserieFR/mods/releases/download/cannelle-v0.3.0-alpha.2-mc1.20.1-fabric/cannelle-fabric-1.20.1-0.3.0-alpha.2.jar) |
 | [Gaufre](guides/gaufre.md) | Régions et protection des constructions | Serveur | 0.2.2-alpha.3 | [JAR ↓](https://github.com/LaPatisserieFR/mods/releases/download/gaufre-v0.2.2-alpha.3-mc1.20.1-fabric/gaufre-fabric-1.20.1-0.2.2-alpha.3.jar) |
@@ -18,11 +19,11 @@ Les versions alpha sont disponibles pour les essais. Le démarrage en jeu reste 
 | [Sorbet](guides/sorbet.md) | Climats, météo et saisons | Serveur | 0.2.0-alpha.3 | [JAR ↓](https://github.com/LaPatisserieFR/mods/releases/download/sorbet-v0.2.0-alpha.3-mc1.20.1-fabric/sorbet-fabric-1.20.1-0.2.0-alpha.3.jar) |
 | [Sucette](guides/sucette.md) | Vocal de proximité, avec Simple Voice Chat | Serveur · client facultatif | 0.1.0-alpha.1 | [JAR ↓](https://github.com/LaPatisserieFR/mods/releases/download/sucette-v0.1.0-alpha.1-mc1.20.1-fabric/sucette-fabric-1.20.1-0.1.0-alpha.1.jar) |
 
-[Sucre](guides/sucre.md) est intégré aux sept mods. Les développeurs peuvent consulter les [tutoriels API](api/README.md) et le [guide des add-ons](api/addons.md).
+[Sucre](guides/sucre.md) est intégré aux huit mods. Les développeurs peuvent consulter les [tutoriels API](api/README.md) et le [guide des add-ons](api/addons.md).
 
 ## En développement
 
-Biscuit (boutiques), Caramel (économie), Glaçage (interfaces graphiques), Madeleine (chat RP et identité), Mille-feuille (factions) et Tisane (soins) ne font pas partie de cette vague alpha.
+Caramel (économie), Glaçage (interfaces graphiques), Madeleine (chat RP et identité), Mille-feuille (factions) et Tisane (soins) ne font pas partie de cette vague alpha.
 
 ## Installation
 
