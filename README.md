@@ -2,7 +2,7 @@
 
 Mods pour **Minecraft Java 1.20.1 · Fabric**. Installez uniquement les mods qui vous intéressent.
 
-[Installation](#installation) · [Versions](versions/README.md) · [Guides utilisateur](guides/README.md) · [API](api/README.md) · [Packs de ressources](ressources/README.md)
+[Licence 1.2](LICENCE-MODS.md) · [Installation](#installation) · [Versions](versions/README.md) · [Guides utilisateur](guides/README.md) · [API](api/README.md) · [Packs de ressources](ressources/README.md)
 
 ## Mods
 
@@ -40,4 +40,6 @@ Consultez le [tableau de compatibilité](versions/README.md) pour retrouver la d
 
 ## Licence
 
-La [licence La Pâtisserie](LICENCE-MODS.md) autorise l’usage non commercial avec attribution, les add-ons indépendants et les packs externes. Conservez les JAR intacts et partagez le lien officiel.
+Consultez la [licence La Pâtisserie 1.2](LICENCE-MODS.md) avant le téléchargement. Les serveurs monétisés sont interdits, même pour des achats cosmétiques. Les dons sans contrepartie sont limités aux frais réels du serveur. Les vidéos et directs monétisés sont autorisés avec crédit.
+
+Les add-ons indépendants et modpacks gratuits non commerciaux sont autorisés sous conditions. Utilisez le téléchargement officiel sans redistribuer les JAR. La décompilation et la rétro-ingénierie sont interdites sous réserve des exceptions légales, des droits des tiers et des autorisations écrites des titulaires.

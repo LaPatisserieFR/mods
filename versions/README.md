@@ -1,5 +1,7 @@
 # Choisir une version
 
+Avant de télécharger, consultez la licence jointe à la version choisie. La [licence La Pâtisserie 1.2](../LICENCE-MODS.md) concerne les distributions qui la désignent.
+
 [Catalogue des mods](../README.md) · [Releases GitHub](https://github.com/LaPatisserieFR/mods/releases)
 
 Les versions alpha sont disponibles pour les essais.
