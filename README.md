@@ -15,7 +15,7 @@ Les versions alpha sont disponibles pour les essais. Le démarrage en jeu reste 
 | [Cannelle](guides/cannelle.md) | Ambiances sonores et effets visuels | Client · serveur facultatif | 0.3.0-alpha.2 | [JAR ↓](https://github.com/LaPatisserieFR/mods/releases/download/cannelle-v0.3.0-alpha.2-mc1.20.1-fabric/cannelle-fabric-1.20.1-0.3.0-alpha.2.jar) |
 | [Gaufre](guides/gaufre.md) | Régions et protection des constructions | Serveur | 0.2.2-alpha.2 | [JAR ↓](https://github.com/LaPatisserieFR/mods/releases/download/gaufre-v0.2.2-alpha.2-mc1.20.1-fabric/gaufre-fabric-1.20.1-0.2.2-alpha.2.jar) |
 | [Miettes](guides/miettes.md) | Tables de butin et points de fouille | Serveur | 4.1.1-alpha.1 | [JAR ↓](https://github.com/LaPatisserieFR/mods/releases/download/miettes-v4.1.1-alpha.1-mc1.20.1-fabric/miettes-fabric-1.20.1-4.1.1-alpha.1.jar) |
-| [Sorbet](guides/sorbet.md) | Climats, météo et saisons | Serveur | 0.2.0-alpha.2 | [JAR ↓](https://github.com/LaPatisserieFR/mods/releases/download/sorbet-v0.2.0-alpha.2-mc1.20.1-fabric/sorbet-fabric-1.20.1-0.2.0-alpha.2.jar) |
+| [Sorbet](guides/sorbet.md) | Climats, météo et saisons | Serveur | 0.2.0-alpha.3 | [JAR ↓](https://github.com/LaPatisserieFR/mods/releases/download/sorbet-v0.2.0-alpha.3-mc1.20.1-fabric/sorbet-fabric-1.20.1-0.2.0-alpha.3.jar) |
 | [Sucette](guides/sucette.md) | Vocal de proximité, avec Simple Voice Chat | Serveur · client facultatif | 0.1.0-alpha.1 | [JAR ↓](https://github.com/LaPatisserieFR/mods/releases/download/sucette-v0.1.0-alpha.1-mc1.20.1-fabric/sucette-fabric-1.20.1-0.1.0-alpha.1.jar) |
 
 [Sucre](guides/sucre.md) est intégré aux sept mods. Les développeurs peuvent consulter les [tutoriels API](api/README.md) et le [guide des add-ons](api/addons.md).
