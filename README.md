@@ -24,7 +24,7 @@ Les versions alpha sont disponibles pour les essais. Le démarrage en jeu reste 
 
 ## En développement
 
-Caramel (économie), Glaçage (interfaces graphiques), Mille-feuille (factions) et Tisane (soins) ne font pas partie de cette vague alpha.
+Caramel (économie), Glaçage (interfaces graphiques), Mille-feuille (factions) et [Tisane](guides/tisane.md) (soins) ne font pas partie de cette vague alpha.
 
 ## Installation
 
