@@ -4,7 +4,7 @@
 
 Adaptez les sons et les effets visuels au lieu et à l’heure.
 
-**Minecraft Java 1.20.1 · Fabric · Client · serveur facultatif** · 0.3.0-alpha.1 · [Télécharger le JAR](https://github.com/LaPatisserieFR/mods/releases/download/cannelle-v0.3.0-alpha.1-mc1.20.1-fabric/cannelle-fabric-1.20.1-0.3.0-alpha.1.jar) · [Notes de version](https://github.com/LaPatisserieFR/mods/releases/tag/cannelle-v0.3.0-alpha.1-mc1.20.1-fabric)
+**Minecraft Java 1.20.1 · Fabric · Client · serveur facultatif** · 0.3.0-alpha.2 · [Télécharger le JAR](https://github.com/LaPatisserieFR/mods/releases/download/cannelle-v0.3.0-alpha.2-mc1.20.1-fabric/cannelle-fabric-1.20.1-0.3.0-alpha.2.jar) · [Notes de version](https://github.com/LaPatisserieFR/mods/releases/tag/cannelle-v0.3.0-alpha.2-mc1.20.1-fabric)
 
 Installez le mod sur le client. Le serveur est facultatif pour les ambiances locales. [Prérequis et installation](../README.md#installation).
 
