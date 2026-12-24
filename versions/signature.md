@@ -10,6 +10,8 @@ Ces instructions concernent les distributions alpha signées. Utilisez le JDK 21
 
 Téléchargez le JAR, le certificat public `alpha.cer` et les empreintes depuis la publication officielle. Comparez l’empreinte du certificat à celle annoncée par La Pâtisserie sur un canal de confiance avant de l’utiliser. Le certificat alpha est autosigné.
 
+Certains JAR alpha, dont tous ceux publiés jusqu’au 23 décembre 2026, contrôlent aussi les dates du certificat : ils refusent de démarrer si l’horloge de la machine est avant le 21 décembre 2026 ou après le 20 décembre 2031.
+
 Empreinte SHA-256 du certificat public au format DER :
 
 ```text
