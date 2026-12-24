@@ -32,8 +32,10 @@ $controle = @{
 Pour démarrer, utilisez systématiquement cette commande qui refait les contrôles avant Java.
 
 ```powershell
-& 'D:\Controle\demarrer.ps1' @controle -Lancer -Java 'C:\Program Files\Java\jdk-17\bin\java.exe'
+& 'D:\Controle\demarrer.ps1' @controle -Lancer -Java 'C:\Program Files\Java\jdk-17\bin\java.exe' -Memoire 8G
 ```
+
+`-Memoire` fixe la mémoire maximale de Java (`-Xmx`), par exemple `8G` ou `6144M`. Sans ce paramètre, Java se limite en général à un quart de la mémoire de la machine.
 
 Le lanceur refuse les variables `JAVA_TOOL_OPTIONS`, `JDK_JAVA_OPTIONS`, `_JAVA_OPTIONS` et `CLASSPATH`. Il active `-XX:+DisableAttachMechanism`, ce qui limite aussi certains diagnostics Java en cours d’exécution. [Options de la JVM Java 17](https://docs.oracle.com/en/java/javase/17/docs/specs/man/java.html)
 

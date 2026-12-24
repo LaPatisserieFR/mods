@@ -18,9 +18,11 @@ Dans un projet Fabric Loom, placez les dépendances locales autorisées dans `li
 ```groovy
 dependencies {
     compileOnly files("libs/sucre-api-0.9.1.jar")
-    modImplementation files("libs/miettes-fabric-1.20.1-4.1.1-alpha.1.jar")
+    modCompileOnly files("libs/miettes-fabric-1.20.1-4.1.1-alpha.1.jar")
 }
 ```
+
+Miettes ne sert ici qu’à compiler. N’utilisez pas `modImplementation` : Loom modifie le JAR, sa signature n’est plus valable et `runServer` s’arrête. Essayez votre mod sur un vrai serveur Fabric, avec le JAR officiel intact.
 
 Le contrat Java de Sucre suffit à la compilation. Pour l’exécution, vérifiez qu’un mod chargé fournit le pont Sucre compatible avec l’API utilisée. Si votre intégration dépend de Sucre 0.9.1, une copie embarquée plus ancienne ne suffit pas. Déclarez les dépendances obligatoires dans `fabric.mod.json` et testez leur résolution au démarrage.
 

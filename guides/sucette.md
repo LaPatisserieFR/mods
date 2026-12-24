@@ -33,4 +33,8 @@ Modifiez `config/sucette/sucette.properties`, puis lancez `/reload`.
 
 Ces portées remplacent celles de Simple Voice Chat. Dans la configuration de ce dernier, gardez `enable_groups=true` et `broadcast_range=-1`. Quand les groupes ne sont pas ouverts à tous, ils sont réservés aux opérateurs de niveau 2 et aux joueurs qui ont la permission `sucette.vocal.groupes`.
 
+## Avec Bavoir
+
+La modération de Bavoir ne s’applique pas encore à la voix. Un joueur muet peut toujours parler au micro. La voix d’un membre du staff en vanish est toujours envoyée aux joueurs à portée : Simple Voice Chat ne la joue normalement pas chez ceux qui ne le voient pas, mais elle reste audible dans un groupe vocal, ou en spectateur si `spectator_interaction=true`.
+
 [Retour aux mods](../README.md#mods) · [Versions](../README.md#versions)

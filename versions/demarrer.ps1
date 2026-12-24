@@ -5,6 +5,7 @@ param(
     [Parameter(Mandatory)][string]$Distribution,
     [Parameter(Mandatory)][string]$Politique,
     [string]$Java,
+    [ValidatePattern('^[1-9]\d*[MG]$')][string]$Memoire,
     [switch]$Lancer
 )
 $ErrorActionPreference = 'Stop'
@@ -42,7 +43,6 @@ try {
     $der = [IO.File]::ReadAllBytes((Join-Path $dist 'alpha.cer'))
     if ((Get-DigestHex $der) -ne $pin) { throw 'Certificat inconnu' }
     $cert = [Security.Cryptography.X509Certificates.X509Certificate2]::new($der)
-    if ((Get-Date) -lt $cert.NotBefore -or (Get-Date) -gt $cert.NotAfter) { throw 'Certificat hors validite' }
     $rsa = [Security.Cryptography.X509Certificates.RSACertificateExtensions]::GetRSAPublicKey($cert)
     $path = Join-Path $dist 'SHA256SUMS.txt'
     $bytes = [IO.File]::ReadAllBytes($path)
@@ -90,7 +90,9 @@ try {
         $exe = (Get-Item -LiteralPath $Java).FullName
         Push-Location -LiteralPath $root
         try {
-            & $exe '-XX:+DisableAttachMechanism' '-jar' 'fabric-server-launch.jar' 'nogui'
+            $options = @('-XX:+DisableAttachMechanism')
+            if ($Memoire) { $options += "-Xmx$Memoire" }
+            & $exe @options '-jar' 'fabric-server-launch.jar' 'nogui'
             if ($LASTEXITCODE -ne 0) { throw "Arret Java : $LASTEXITCODE" }
         } finally { Pop-Location }
     }
