@@ -12,6 +12,7 @@ Les guides actuels concernent Minecraft Java 1.20.1 avec Fabric. Pour une distri
 | Comprendre les saisons et la météo | [Sorbet](sorbet.md) |
 | Régler les effets visuels et sonores | [Cannelle](cannelle.md) |
 | Créer son personnage et parler en RP | [Madeleine](madeleine.md) |
+| Consulter son solde et payer un joueur | [Caramel](caramel.md#consulter-et-payer) |
 | Chuchoter, parler ou crier en vocal | [Sucette](sucette.md) |
 | Soigner ses blessures et celles des autres | [Tisane](tisane.md) |
 | Changer une texture, un son ou une traduction | [Packs de ressources](../ressources/README.md) |
@@ -21,6 +22,7 @@ Les guides actuels concernent Minecraft Java 1.20.1 avec Fabric. Pour une distri
 | Objectif | Guide |
 | --- | --- |
 | Ouvrir des boutiques | [Biscuit](biscuit.md) |
+| Gérer la monnaie, les comptes et les caisses | [Caramel](caramel.md) |
 | Délimiter une région | [Gaufre](gaufre.md) |
 | Créer une catégorie de butin | [Miettes](miettes.md) |
 | Consulter les sanctions | [Bavoir](bavoir.md) |

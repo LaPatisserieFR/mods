@@ -20,7 +20,7 @@ Retrouvez vos boutiques avec `/biscuit boutique liste`. Pour en supprimer une, v
 ## Fixer un prix
 
 - **En objets** : un ou deux objets différents, au choix du même type ou exactement identiques. Fonctionne sans mod d’économie.
-- **En argent** : demande un mod d’économie compatible. Sans lui, ces offres apparaissent grisées.
+- **En argent** : demande un mod d’économie compatible, comme [Caramel](caramel.md). Sans lui, ces offres apparaissent grisées.
 - **Les deux** à la fois.
 
 Une boutique peut aussi acheter des objets aux joueurs, en argent seulement. C’est le propriétaire qui paie.
@@ -61,7 +61,7 @@ Modifiez `config/biscuit/biscuit.properties`, créé au premier démarrage, puis
 
 ## Limites connues de l’alpha
 
-- Les prix en argent ont été essayés avec une économie de test, pas encore avec un mod d’économie publié.
+- Les prix en argent ont été essayés avec Caramel 0.2.0-alpha.1 et des clients automatisés ; l’essai avec de vrais joueurs reste à faire.
 - Si le serveur s’arrête brutalement juste après la suppression d’une boutique, le stock tombé au sol peut être perdu.
 - Une boutique admin posée sur une porte peut disparaître si un zombie défonce la porte en difficulté difficile.
 - Le jeu solo n’a pas été essayé.
