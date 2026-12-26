@@ -2,6 +2,8 @@
 
 [Préparer le projet](README.md) · [Guide utilisateur](../guides/sucre.md)
 
+**Tutoriel réservé à l’équipe de La Pâtisserie.** Il demande `sucre-api-0.9.1.jar`, qui n’est pas public. Pour un add-on indépendant, utilisez l’[API de Miettes](miettes.md).
+
 Appelez cette méthode sur le thread serveur pendant une session active, par exemple depuis le gestionnaire d’une commande. Passez l’UUID du joueur concerné.
 
 ```java
