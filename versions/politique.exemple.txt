@@ -2,8 +2,9 @@
 officiel  mods/bavoir-fabric-1.20.1-1.1.1-alpha.1.jar
 officiel  mods/biscuit-fabric-1.20.1-0.1.0-alpha.1.jar
 officiel  mods/caramel-fabric-1.20.1-0.2.0-alpha.1.jar
-officiel  mods/gaufre-fabric-1.20.1-0.2.2-alpha.3.jar
+officiel  mods/gaufre-fabric-1.20.1-0.3.0-alpha.1.jar
 officiel  mods/miettes-fabric-1.20.1-4.1.1-alpha.1.jar
+officiel  mods/mille-feuille-fabric-1.20.1-0.1.0-alpha.1.jar
 officiel  mods/sorbet-fabric-1.20.1-0.2.0-alpha.4.jar
 officiel  mods/brioche-fabric-1.20.1-0.3.1-alpha.2.jar
 officiel  mods/cannelle-fabric-1.20.1-0.3.0-alpha.2.jar
