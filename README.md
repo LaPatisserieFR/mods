@@ -6,7 +6,7 @@ Mods pour **Minecraft Java 1.20.1 · Fabric**. Installez uniquement les mods qui
 
 ## Mods
 
-Les versions alpha sont disponibles pour les essais. Le démarrage en jeu reste à valider. Utilisez une copie de votre monde pour les essais.
+Les versions alpha sont disponibles pour les essais. Leur démarrage a été vérifié ; les essais complets avec de vrais joueurs restent à faire. Utilisez une copie de votre monde.
 
 | Mod | Fonction | Installation | Version | Téléchargement |
 | --- | --- | --- | --- | --- |

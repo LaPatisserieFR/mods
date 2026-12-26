@@ -38,7 +38,7 @@ Réglez `preset` dans `config/tisane/tisane.properties`, puis lancez `/tisane re
 | Saignement | Ne tue pas | Peut tuer |
 | Coma, maladies et addiction | Coupés | Actifs |
 
-Chaque module se règle aussi à part, avec `true` ou `false` : `module.coma`, `module.illnesses` et `module.addiction`. Avec `module.medics=true`, les derniers soins des blessures majeures sont réservés à la permission `tisane.soin.medecin`, accordée par défaut aux opérateurs de niveau 2.
+Chaque module se règle aussi à part, avec `true` ou `false`. Retirez le `#` au début de sa ligne, sinon elle est ignorée : `module.coma`, `module.illnesses` et `module.addiction`. Avec `module.medics=true`, les derniers soins des blessures majeures sont réservés à la permission `tisane.soin.medecin`, accordée par défaut aux opérateurs de niveau 2.
 
 ## Survivre au coma
 
@@ -50,7 +50,15 @@ Quand le module est actif, un joueur qui devrait mourir tombe inconscient, sauf 
 ## Éviter les maladies et le manque
 
 - **Maladies** : évitez les aliments crus ou toxiques, les morsures venimeuses et les plaies laissées sans soin. Le froid humide donne la grippe, qui est contagieuse. Une infection non soignée ne guérit pas à son dernier stade.
-- **Substances** : l’antidouleur fort, l’eau-de-vie et le tabac se prennent en maintenant le clic droit. Leur effet raccourcit avec l’habitude, et l’arrêt cause un manque. Trop de prises d’affilée causent une surdose, qui peut tuer.
+- **Substances** : elles se prennent en maintenant le clic droit. Leur effet raccourcit avec l’habitude, et l’arrêt cause un manque.
+
+| Substance | Effet | Fabrication, sans forme |
+| --- | --- | --- |
+| Antidouleur fort | Masque la douleur | Fiole, coquelicot et sucre |
+| Eau-de-vie | Masque la douleur, coups plus forts, marche plus lente | Fiole, pomme et sucre |
+| Tabac roulé | Minage un peu plus rapide | Papier et fougère |
+
+Avec le préréglage `realistic`, trop de prises d’affilée d’antidouleur fort ou d’eau-de-vie causent une surdose, qui peut tuer. Avec `light`, il n’y a pas de surdose.
 
 ## Commandes d’administration
 
