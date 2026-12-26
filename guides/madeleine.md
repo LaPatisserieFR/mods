@@ -27,6 +27,21 @@ Installez le mod sur le serveur uniquement. Les joueurs peuvent se connecter ave
 | `/roll 2d6+3` | Lancer des dés |
 | `/hrp` | Parler hors RP, à tout le serveur |
 
+## Gérer les fiches
+
+Un nom mal saisi ne peut être corrigé que par le staff. Ces commandes commencent par `/madeleine fiches` et fonctionnent aussi pour un joueur déconnecté.
+
+| Commande | Effet | Permission |
+| --- | --- | --- |
+| `voir <joueur>` | Lire la fiche | `madeleine.staff.fiches` |
+| `modifier <joueur> <champ> <valeur>` | Corriger un champ | `madeleine.staff.fiches` |
+| `reinitialiser <joueur> confirmer` | Vider la fiche | `madeleine.staff.fiches` |
+| `attente` | Lister les fiches à valider | `madeleine.staff.validation` |
+| `accepter <joueur> <numéro>` | Accepter une fiche | `madeleine.staff.validation` |
+| `refuser <joueur> <numéro> <motif>` | Refuser une fiche | `madeleine.staff.validation` |
+
+Exemple : `/madeleine fiches modifier Alex nom Martin`. Sans gestionnaire de permissions, ces commandes demandent le niveau opérateur 2. Les trois dernières servent avec `validation.enabled=true`.
+
 ## Régler le serveur
 
 Modifiez les fichiers de `config/madeleine/`, puis lancez `/reload`. `chat.enabled=false` rend le chat vanilla ; `identity.enabled=false` coupe l’identité.
