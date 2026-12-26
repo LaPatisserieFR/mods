@@ -4,7 +4,7 @@
 
 Protégez des régions et gérez les droits de construction.
 
-**Minecraft Java 1.20.1 · Fabric · Serveur** · 0.3.0-alpha.1 · [Télécharger le JAR](https://github.com/LaPatisserieFR/mods/releases/download/gaufre-v0.3.0-alpha.1-mc1.20.1-fabric/gaufre-fabric-1.20.1-0.3.0-alpha.1.jar) · [Notes de version](https://github.com/LaPatisserieFR/mods/releases/tag/gaufre-v0.3.0-alpha.1-mc1.20.1-fabric)
+**Minecraft Java 1.20.1 · Fabric · Serveur** · 0.3.0-alpha.2 · [Télécharger le JAR](https://github.com/LaPatisserieFR/mods/releases/download/gaufre-v0.3.0-alpha.2-mc1.20.1-fabric/gaufre-fabric-1.20.1-0.3.0-alpha.2.jar) · [Notes de version](https://github.com/LaPatisserieFR/mods/releases/tag/gaufre-v0.3.0-alpha.2-mc1.20.1-fabric)
 
 Installez le mod sur le serveur uniquement. Les joueurs peuvent se connecter avec un client vanilla. [Prérequis et installation](../README.md#installation).
 

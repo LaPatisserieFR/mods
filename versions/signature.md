@@ -21,7 +21,7 @@ c9975388ef85439c0d39f2ac3c736c66e282decdb53a11d78922b14ab176e565
 Dans PowerShell, remplacez le nom d’exemple par le fichier reçu. Comparez la deuxième empreinte à la ligne du même nom dans `SHA256SUMS.txt`.
 
 ```powershell
-$jar = 'gaufre-fabric-1.20.1-0.3.0-alpha.1.jar'
+$jar = 'gaufre-fabric-1.20.1-0.3.0-alpha.2.jar'
 Get-FileHash -Algorithm SHA256 -LiteralPath .\alpha.cer
 Get-FileHash -Algorithm SHA256 -LiteralPath $jar
 ```
